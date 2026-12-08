@@ -140,7 +140,7 @@ is_list_of_type([1, "x"], int)     # False
 the umbrella with `pip install scitex[types]` to use as
 `scitex.types` (Python) or `scitex types ...` (CLI).
 
->Four Freedoms for Research
+>Four Freedoms for Scientific Research
 >
 >0. The freedom to **run** your research anywhere — your machine, your terms.
 >1. The freedom to **study** how every step works — from raw data to final manuscript.
